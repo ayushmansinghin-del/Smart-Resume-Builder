@@ -1,0 +1,6 @@
+# Smart Resume Builder — Python dependencies
+# tkinter is part of the Python standard library (no install needed).
+
+# PDF export (at least one is recommended):
+reportlab>=3.6     # preferred — richer layout support
+# fpdf2>=2.7       # lightweight alternative (uncomment if reportlab unavailable)
